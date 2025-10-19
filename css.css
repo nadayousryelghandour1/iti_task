@@ -1,0 +1,229 @@
+body{
+    margin: 30px auto;
+    padding: 0 10%;
+    font-family: 'Nirmala UI';
+}
+
+ul#nav {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 8%;
+    position: sticky;
+
+}
+
+ul#nav li {
+    display: inline-block;
+    padding-right: 30px;
+    cursor: pointer;
+}
+
+ul#nav li:hover{
+    color: #4b2aad;
+    font-size: 110%;
+}
+
+ul#nav li:first-child {
+    color: #4b2aad;
+    font-weight: bold;
+    font-size: 30px;
+    font-family: Verdana;
+    cursor: alias;
+}
+
+.button {
+    color: white;
+    font-weight: bold;
+    background: #4b2aad;
+    padding: 10px 15px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.button:hover{
+    color: #4b2aad;
+    background: white;
+}
+
+
+ul#nav li:nth-last-child(3) {
+    margin-right: 29%;
+}
+
+
+
+/* **************************************************************** */
+.image {
+    float: right;
+    width: 46%;
+    height: auto;
+    border: 1px solid rgba(0, 0, 0, 0.334);
+    border-radius: 15px;
+    margin-right:30px ;
+}
+
+#divtop{
+    width: 700px;
+    margin-bottom: 50px;
+}
+
+.gold{
+    color: #cab1a1;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.headings{
+    font-size: 45px;
+    margin-bottom: 10px;
+    font-family: 'Sitka Banner';
+    font-weight:bold;
+    margin-top: 20px;
+}
+
+
+.def{
+    font-size: 21px;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+#divtop .headings , #divtop .def{
+    padding-right: 210px;
+}
+
+.clear{
+    clear: both;
+    margin-bottom:100px ;
+}
+
+/* **************************************************************** */
+.centerdiv{
+    text-align: center;
+    margin: 70px  auto;
+    width: 930px;
+}
+
+/* **************************************************************** */
+
+
+#third .headings{
+    font-size: 20px;
+    text-align: center;
+    margin: 0px;
+    padding-top: 10px;
+}
+#third .def{
+    font-size: 15px;
+    font-weight: 100;
+    text-align: center;
+}
+ 
+.float{
+    width: 350px;
+    float: left;
+    margin: 0px 15px;
+}
+
+
+.circle{
+    width: 60px;
+    height: 60px;
+    background-color: #f5efeb;
+    border-radius: 50%;
+    margin: 10px auto;
+    color: #cab1a1;
+}
+
+.icon{
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+/* **************************************************************** */
+.divsecond{
+    width: 550px;
+}
+.divsecond .headings{
+   font-size: 30px;
+}
+
+.divsecond .def{
+   font-size: 17px;
+}
+
+.goto{
+    color: #4b2aad; 
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+.goto:hover{
+    font-size: 120%;
+}
+/* **************************************************************** */
+.opnion{
+    margin: 10px auto;
+    width: 85%;
+    text-align: center;
+    margin: 100px;
+}
+
+.opnion .headings{
+    font-size: 25px;
+}
+
+/* **************************************************************** */
+.lastdiv{
+    background-color: #201445;
+    padding: 60px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 100px;
+}
+.lastdiv .headings{
+    color: white;
+    font-size: 30px;
+}
+.lastdiv .def{
+    color: #b2b1b1;
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+.lastdiv .button{
+    background-color: #8f76da;
+    padding: 15px 40px;
+    color: white;
+}
+.lastdiv .button:hover{
+    background-color: white;
+    padding: 15px 40px;
+    color: #8f76da;
+}
+/* **************************************************************** */
+.footer{
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    width: 46.8%;
+    background-color: #f5efeb;
+    padding: 70px 400px;
+}
+.footer .headings{
+    color: black;
+    text-decoration: none;
+    font-size:20px ;
+    margin-right: 20px;
+}
+.footer a{
+    margin-right: 10px;
+    text-decoration: underline;
+    cursor: pointer;
+    color: #6b6a6a;
+}
+.footer div{
+    margin-bottom: 20px;
+}
+
+
